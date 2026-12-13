@@ -1,0 +1,6 @@
+{
+  "AGC1024": {"phone": "0901234567", "status": "dang_giao",    "books": ["BK001"],          "carrier": "GHN",  "eta": "2026-12-16"},
+  "AGC1025": {"phone": "0912345678", "status": "da_giao",      "books": ["BK003", "BK004"], "carrier": "GHTK", "eta": "2026-12-10"},
+  "AGC1026": {"phone": "0987654321", "status": "cho_xac_nhan", "books": ["BK002"],          "carrier": null,   "eta": null},
+  "AGC1027": {"phone": "0901234567", "status": "da_huy",       "books": ["BK005"],          "carrier": null,   "eta": null}
+}

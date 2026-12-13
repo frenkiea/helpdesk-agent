@@ -1,0 +1,7 @@
+{
+  "BK001": {"title": "Nhà Giả Kim",          "author": "Paulo Coelho",  "stock": 12, "price": 79000},
+  "BK002": {"title": "Đắc Nhân Tâm",         "author": "Dale Carnegie", "stock": 0,  "price": 86000},
+  "BK003": {"title": "Tuổi Trẻ Đáng Giá Bao Nhiêu", "author": "Rosie Nguyễn", "stock": 5, "price": 90000},
+  "BK004": {"title": "Dế Mèn Phiêu Lưu Ký",  "author": "Tô Hoài",       "stock": 3,  "price": 45000},
+  "BK005": {"title": "Cây Cam Ngọt Của Tôi", "author": "José Mauro de Vasconcelos", "stock": 8, "price": 108000}
+}
