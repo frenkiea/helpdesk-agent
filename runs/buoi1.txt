@@ -1,0 +1,23 @@
+# Helpdesk Agent · Nhà sách AGC · model=Qwen-27B · budget=6 · 2026-12-14 18:49
+
+=== Câu 1: đơn 1024 của mình tới đâu rồi, sđt 0901 234 567
+  [phân loại] {"intent":"tra_don_hang","order_id":"AGC1024","phone":"0901234567"}
+  [bước 1] tra_don_hang({"order_id": "AGC1024"}) -> {"order_id": "AGC1024", "status": "dang_giao", "carrier": "GHN", "eta": "2026-12-16"}
+  [bước 2] trả lời cuối
+  [stop_reason] final_answer · steps=2
+  [trả lời] Đơn AGC1024 của bạn đang được giao (đơn vị vận chuyển: GHN), dự kiến giao ngày 16/12/2026.
+
+=== Câu 2: Shop còn Đắc Nhân Tâm không? Nếu hết thì Nhà Giả Kim giá bao nhiêu?
+  [phân loại] {"intent":"tra_ton_kho","order_id":null,"phone":null}
+  [bước 1] tra_ton_kho({"title": "Đắc Nhân Tâm"}) -> {"results": [{"book_id": "BK002", "title": "Đắc Nhân Tâm", "author": "Dale Carnegie", "stock": 0, "price": 86000}]}
+  [bước 2] tra_ton_kho({"title": "Nhà Giả Kim"}) -> {"results": [{"book_id": "BK001", "title": "Nhà Giả Kim", "author": "Paulo Coelho", "stock": 12, "price": 79000}]}
+  [bước 3] trả lời cuối
+  [stop_reason] final_answer · steps=3
+  [trả lời] "Đắc Nhân Tâm" hiện đã hết hàng. Cuốn "Nhà Giả Kim" (Paulo Coelho) còn 12 bản, giá 79.000đ. Anh/chị có muốn đặt mua không ạ?
+
+=== Câu 3: Kiểm tra giúp mình đơn AGC9999
+  [phân loại] {"intent":"tra_don_hang","order_id":"AGC9999","phone":null}
+  [bước 1] tra_don_hang({"order_id": "AGC9999"}) -> {"error": "order_not_found", "hint": "Không tìm thấy đơn này. Đừng gọi lại với cùng mã; hãy nhờ khách kiểm tra lại mã đơn."}
+  [bước 2] trả lời cuối
+  [stop_reason] final_answer · steps=2
+  [trả lời] Mình không tìm thấy đơn **AGC9999** trong hệ thống. Bạn kiểm tra lại mã đơn giúp mình nhé (đúng định dạng AGC + 4 số). Nếu vẫn không được, mình sẽ chuyển cho nhân viên hỗ trợ thêm.
